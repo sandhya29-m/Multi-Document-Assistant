@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# App data
+data/*
+!data/.gitkeep
+!data/processed_files.json
+chroma_db/*
+!chroma_db/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

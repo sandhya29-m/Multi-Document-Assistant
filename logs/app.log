@@ -1,0 +1,436 @@
+2026-06-13 12:59:50,753 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS.pdf
+2026-06-13 12:59:50,759 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 12:59:50,839 | INFO | app.core.rag_pipeline | Processing PDF for ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS.pdf
+2026-06-13 12:59:50,842 | INFO | app.core.pdf_loader | PDF loading started: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS.pdf
+2026-06-13 13:00:26,134 | INFO | app.core.pdf_loader | Number of pages processed: 92
+2026-06-13 13:00:26,142 | INFO | app.core.pdf_loader | Pages skipped: 0
+2026-06-13 13:00:26,145 | INFO | app.core.text_chunker | Text chunking started for source file: R20CSE2202-OPERATING-SYSTEMS.pdf
+2026-06-13 13:00:26,256 | INFO | app.core.text_chunker | Generated 256 chunks for source file: R20CSE2202-OPERATING-SYSTEMS.pdf
+2026-06-13 13:00:26,258 | INFO | app.core.rag_pipeline | Processed 256 chunks from PDF in 35.418s: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS.pdf
+2026-06-13 13:00:26,259 | INFO | app.core.rag_pipeline | Generating embeddings for 256 chunk(s)
+2026-06-13 13:00:26,263 | INFO | app.core.embedder | Generating embeddings for 256 texts with batch size 32
+2026-06-13 13:00:26,266 | INFO | app.core.embedder | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-13 13:02:30,138 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-06-13 13:02:31,045 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-06-13 13:02:50,217 | INFO | app.core.embedder | Generated 256 embeddings
+2026-06-13 13:02:50,225 | INFO | app.core.rag_pipeline | Generated embeddings in 143.966s
+2026-06-13 13:02:50,227 | INFO | app.core.rag_pipeline | Storing 256 embedded chunk(s)
+2026-06-13 13:02:50,228 | INFO | app.core.vector_store | Adding 256 documents to ChromaDB collection
+2026-06-13 13:02:50,228 | INFO | app.core.vector_store | Loading ChromaDB collection: document_collection
+2026-06-13 13:02:50,229 | INFO | app.core.vector_store | Initializing persistent ChromaDB client at: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\chroma_db
+2026-06-13 13:02:58,480 | INFO | app.core.rag_pipeline | Stored embeddings in 8.254s
+2026-06-13 13:02:58,493 | INFO | app.core.processed_files | Tracked processed file: R20CSE2202-OPERATING-SYSTEMS.pdf
+2026-06-13 13:02:58,496 | INFO | app.core.rag_pipeline | Completed ingestion in 187.738s; stored 256 chunks; skipped 0 duplicate(s)
+2026-06-13 13:04:43,015 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:04:43,015 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 13:04:43,052 | INFO | app.core.rag_pipeline | Processing PDF for ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:04:43,052 | INFO | app.core.pdf_loader | PDF loading started: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:04:43,285 | INFO | app.core.pdf_loader | Number of pages processed: 4
+2026-06-13 13:04:43,285 | INFO | app.core.pdf_loader | Pages skipped: 0
+2026-06-13 13:04:43,285 | INFO | app.core.text_chunker | Text chunking started for source file: R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:04:43,285 | INFO | app.core.text_chunker | Generated 12 chunks for source file: R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:04:43,285 | INFO | app.core.rag_pipeline | Processed 12 chunks from PDF in 0.236s: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:04:43,285 | INFO | app.core.rag_pipeline | Generating embeddings for 12 chunk(s)
+2026-06-13 13:04:43,285 | INFO | app.core.embedder | Generating embeddings for 12 texts with batch size 32
+2026-06-13 13:04:43,630 | INFO | app.core.embedder | Generated 12 embeddings
+2026-06-13 13:04:43,630 | INFO | app.core.rag_pipeline | Generated embeddings in 0.344s
+2026-06-13 13:04:43,630 | INFO | app.core.rag_pipeline | Storing 12 embedded chunk(s)
+2026-06-13 13:04:43,630 | INFO | app.core.vector_store | Adding 12 documents to ChromaDB collection
+2026-06-13 13:04:43,696 | INFO | app.core.rag_pipeline | Stored embeddings in 0.063s
+2026-06-13 13:04:43,698 | INFO | app.core.processed_files | Tracked processed file: R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:04:43,698 | INFO | app.core.rag_pipeline | Completed ingestion in 0.674s; stored 12 chunks; skipped 0 duplicate(s)
+2026-06-13 13:04:43,698 | INFO | __main__ | UI document processing completed in 0.679s
+2026-06-13 13:04:59,209 | INFO | app.core.rag_pipeline | Retrieving context through RAG pipeline
+2026-06-13 13:04:59,210 | INFO | app.core.retriever | Retrieving context for question with top_k=3
+2026-06-13 13:04:59,210 | INFO | app.core.embedder | Generating embeddings for 1 texts with batch size 32
+2026-06-13 13:04:59,251 | INFO | app.core.embedder | Generated 1 embeddings
+2026-06-13 13:04:59,252 | INFO | app.core.vector_store | Querying ChromaDB collection with 1 embedding(s), n_results=3
+2026-06-13 13:04:59,292 | INFO | app.core.retriever | Retrieved 3 chunks; 3 met similarity threshold 0.30
+2026-06-13 13:04:59,292 | INFO | app.core.rag_pipeline | Retrieved 3 context chunk(s) in 0.083s
+2026-06-13 13:04:59,293 | INFO | app.core.llm_client | Generating answer with Groq model: llama3-8b-8192
+2026-06-13 13:04:59,293 | ERROR | app.core.llm_client | GROQ_API_KEY is not configured
+2026-06-13 13:04:59,294 | ERROR | app.core.llm_client | Groq answer generation failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+2026-06-13 13:04:59,296 | ERROR | app.core.rag_pipeline | Failed to generate answer
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 187, in generate_answer
+    answer = self.llm_client.generate(messages)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 73, in generate
+    raise LLMClientError("Groq answer generation failed") from exc
+app.core.llm_client.LLMClientError: Groq answer generation failed
+2026-06-13 13:04:59,300 | ERROR | __main__ | Question answering failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 187, in generate_answer
+    answer = self.llm_client.generate(messages)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 73, in generate
+    raise LLMClientError("Groq answer generation failed") from exc
+app.core.llm_client.LLMClientError: Groq answer generation failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app.py", line 167, in handle_user_question
+    answer = pipeline.generate_answer(question=question, context=sources)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 190, in generate_answer
+    raise RAGPipelineError("Failed to generate answer") from exc
+app.core.rag_pipeline.RAGPipelineError: Failed to generate answer
+2026-06-13 13:05:08,128 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:05:08,128 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 13:05:08,217 | INFO | app.core.rag_pipeline | Skipping duplicate file during ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:05:08,219 | INFO | app.core.rag_pipeline | Completed ingestion in 0.089s; stored 0 chunks; skipped 1 duplicate(s)
+2026-06-13 13:05:08,221 | INFO | __main__ | UI document processing completed in 0.112s
+2026-06-13 13:05:10,929 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:05:10,930 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 13:05:10,956 | INFO | app.core.rag_pipeline | Skipping duplicate file during ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:05:10,958 | INFO | app.core.rag_pipeline | Completed ingestion in 0.027s; stored 0 chunks; skipped 1 duplicate(s)
+2026-06-13 13:05:10,959 | INFO | __main__ | UI document processing completed in 0.034s
+2026-06-13 13:05:11,737 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:05:11,740 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 13:05:11,787 | INFO | app.core.rag_pipeline | Skipping duplicate file during ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:05:11,787 | INFO | app.core.rag_pipeline | Completed ingestion in 0.048s; stored 0 chunks; skipped 1 duplicate(s)
+2026-06-13 13:05:11,789 | INFO | __main__ | UI document processing completed in 0.062s
+2026-06-13 13:05:12,303 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:05:12,303 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 13:05:12,333 | INFO | app.core.rag_pipeline | Skipping duplicate file during ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:05:12,333 | INFO | app.core.rag_pipeline | Completed ingestion in 0.029s; stored 0 chunks; skipped 1 duplicate(s)
+2026-06-13 13:05:12,333 | INFO | __main__ | UI document processing completed in 0.037s
+2026-06-13 13:05:18,340 | INFO | app.core.rag_pipeline | Retrieving context through RAG pipeline
+2026-06-13 13:05:18,341 | INFO | app.core.retriever | Retrieving context for question with top_k=3
+2026-06-13 13:05:18,341 | INFO | app.core.embedder | Generating embeddings for 1 texts with batch size 32
+2026-06-13 13:05:18,381 | INFO | app.core.embedder | Generated 1 embeddings
+2026-06-13 13:05:18,383 | INFO | app.core.vector_store | Querying ChromaDB collection with 1 embedding(s), n_results=3
+2026-06-13 13:05:18,392 | INFO | app.core.retriever | Retrieved 3 chunks; 3 met similarity threshold 0.30
+2026-06-13 13:05:18,393 | INFO | app.core.rag_pipeline | Retrieved 3 context chunk(s) in 0.052s
+2026-06-13 13:05:18,394 | INFO | app.core.llm_client | Generating answer with Groq model: llama3-8b-8192
+2026-06-13 13:05:18,394 | ERROR | app.core.llm_client | GROQ_API_KEY is not configured
+2026-06-13 13:05:18,395 | ERROR | app.core.llm_client | Groq answer generation failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+2026-06-13 13:05:18,397 | ERROR | app.core.rag_pipeline | Failed to generate answer
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 187, in generate_answer
+    answer = self.llm_client.generate(messages)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 73, in generate
+    raise LLMClientError("Groq answer generation failed") from exc
+app.core.llm_client.LLMClientError: Groq answer generation failed
+2026-06-13 13:05:18,402 | ERROR | __main__ | Question answering failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 187, in generate_answer
+    answer = self.llm_client.generate(messages)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 73, in generate
+    raise LLMClientError("Groq answer generation failed") from exc
+app.core.llm_client.LLMClientError: Groq answer generation failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app.py", line 167, in handle_user_question
+    answer = pipeline.generate_answer(question=question, context=sources)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 190, in generate_answer
+    raise RAGPipelineError("Failed to generate answer") from exc
+app.core.rag_pipeline.RAGPipelineError: Failed to generate answer
+2026-06-13 13:24:28,430 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:24:28,434 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 13:24:28,463 | INFO | app.core.rag_pipeline | Skipping duplicate file during ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:24:28,464 | INFO | app.core.rag_pipeline | Completed ingestion in 0.030s; stored 0 chunks; skipped 1 duplicate(s)
+2026-06-13 13:24:28,466 | INFO | __main__ | UI document processing completed in 0.040s
+2026-06-13 13:25:59,909 | INFO | app.core.rag_pipeline | Retrieving context through RAG pipeline
+2026-06-13 13:25:59,911 | INFO | app.core.retriever | Retrieving context for question with top_k=3
+2026-06-13 13:25:59,914 | INFO | app.core.embedder | Generating embeddings for 1 texts with batch size 32
+2026-06-13 13:25:59,916 | INFO | app.core.embedder | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-13 13:25:59,925 | ERROR | app.core.embedder | Failed to load embedding model: sentence-transformers/all-MiniLM-L6-v2
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 42, in model
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+2026-06-13 13:25:59,932 | ERROR | app.core.retriever | Failed to embed retrieval question
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 42, in model
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\retriever.py", line 71, in retrieve
+    question_embeddings = self.embedder.embed_texts([question])
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 91, in embed_texts
+    batch_embeddings = self.model.encode(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 47, in model
+    raise EmbeddingError(
+app.core.embedder.EmbeddingError: Failed to load embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-13 13:25:59,940 | ERROR | app.core.rag_pipeline | Failed to retrieve context
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 42, in model
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\retriever.py", line 71, in retrieve
+    question_embeddings = self.embedder.embed_texts([question])
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 91, in embed_texts
+    batch_embeddings = self.model.encode(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 47, in model
+    raise EmbeddingError(
+app.core.embedder.EmbeddingError: Failed to load embedding model: sentence-transformers/all-MiniLM-L6-v2
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 160, in retrieve_context
+    context = self.retriever.retrieve(question)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\retriever.py", line 74, in retrieve
+    raise RetrieverError("Failed to embed retrieval question") from exc
+app.core.retriever.RetrieverError: Failed to embed retrieval question
+2026-06-13 13:25:59,952 | ERROR | __main__ | Question answering failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 42, in model
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\retriever.py", line 71, in retrieve
+    question_embeddings = self.embedder.embed_texts([question])
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 91, in embed_texts
+    batch_embeddings = self.model.encode(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\embedder.py", line 47, in model
+    raise EmbeddingError(
+app.core.embedder.EmbeddingError: Failed to load embedding model: sentence-transformers/all-MiniLM-L6-v2
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 160, in retrieve_context
+    context = self.retriever.retrieve(question)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\retriever.py", line 74, in retrieve
+    raise RetrieverError("Failed to embed retrieval question") from exc
+app.core.retriever.RetrieverError: Failed to embed retrieval question
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app.py", line 166, in handle_user_question
+    sources = pipeline.retrieve_context(question)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 163, in retrieve_context
+    raise RAGPipelineError("Failed to retrieve context") from exc
+app.core.rag_pipeline.RAGPipelineError: Failed to retrieve context
+2026-06-13 13:29:42,575 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:29:42,577 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 13:29:42,596 | INFO | app.core.rag_pipeline | Skipping duplicate file during ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:29:42,602 | INFO | app.core.rag_pipeline | Completed ingestion in 0.025s; stored 0 chunks; skipped 1 duplicate(s)
+2026-06-13 13:29:42,603 | INFO | __main__ | UI document processing completed in 0.033s
+2026-06-13 13:30:00,961 | INFO | app.core.rag_pipeline | Retrieving context through RAG pipeline
+2026-06-13 13:30:00,962 | INFO | app.core.retriever | Retrieving context for question with top_k=3
+2026-06-13 13:30:00,963 | INFO | app.core.embedder | Generating embeddings for 1 texts with batch size 32
+2026-06-13 13:30:00,963 | INFO | app.core.embedder | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-13 13:30:41,648 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-06-13 13:30:42,433 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-06-13 13:30:49,537 | INFO | app.core.embedder | Generated 1 embeddings
+2026-06-13 13:30:49,538 | INFO | app.core.vector_store | Querying ChromaDB collection with 1 embedding(s), n_results=3
+2026-06-13 13:30:49,538 | INFO | app.core.vector_store | Loading ChromaDB collection: document_collection
+2026-06-13 13:30:49,539 | INFO | app.core.vector_store | Initializing persistent ChromaDB client at: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\chroma_db
+2026-06-13 13:30:53,382 | INFO | app.core.retriever | Retrieved 3 chunks; 3 met similarity threshold 0.30
+2026-06-13 13:30:53,382 | INFO | app.core.rag_pipeline | Retrieved 3 context chunk(s) in 52.421s
+2026-06-13 13:30:53,382 | INFO | app.core.llm_client | Generating answer with Groq model: llama3-8b-8192
+2026-06-13 13:30:53,383 | ERROR | app.core.llm_client | GROQ_API_KEY is not configured
+2026-06-13 13:30:53,383 | ERROR | app.core.llm_client | Groq answer generation failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+2026-06-13 13:30:53,385 | ERROR | app.core.rag_pipeline | Failed to generate answer
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 187, in generate_answer
+    answer = self.llm_client.generate(messages)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 73, in generate
+    raise LLMClientError("Groq answer generation failed") from exc
+app.core.llm_client.LLMClientError: Groq answer generation failed
+2026-06-13 13:30:53,386 | ERROR | __main__ | Question answering failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 64, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 46, in client
+    raise LLMClientError("GROQ_API_KEY is not configured")
+app.core.llm_client.LLMClientError: GROQ_API_KEY is not configured
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 187, in generate_answer
+    answer = self.llm_client.generate(messages)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 73, in generate
+    raise LLMClientError("Groq answer generation failed") from exc
+app.core.llm_client.LLMClientError: Groq answer generation failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app.py", line 167, in handle_user_question
+    answer = pipeline.generate_answer(question=question, context=sources)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 190, in generate_answer
+    raise RAGPipelineError("Failed to generate answer") from exc
+app.core.rag_pipeline.RAGPipelineError: Failed to generate answer
+2026-06-13 13:43:03,854 | INFO | app.core.rag_pipeline | Configured Groq API key for current pipeline session
+2026-06-13 13:43:16,228 | INFO | app.core.rag_pipeline | Configured Groq API key for current pipeline session
+2026-06-13 13:43:18,167 | INFO | app.core.rag_pipeline | Configured Groq API key for current pipeline session
+2026-06-13 13:43:18,176 | INFO | __main__ | Saved uploaded PDF: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:43:18,178 | INFO | app.core.rag_pipeline | Starting ingestion for 1 document(s)
+2026-06-13 13:43:18,205 | INFO | app.core.rag_pipeline | Skipping duplicate file during ingestion: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\data\uploads\R20CSE2202-OPERATING-SYSTEMS-42-45.pdf
+2026-06-13 13:43:18,206 | INFO | app.core.rag_pipeline | Completed ingestion in 0.028s; stored 0 chunks; skipped 1 duplicate(s)
+2026-06-13 13:43:18,207 | INFO | __main__ | UI document processing completed in 0.036s
+2026-06-13 13:43:52,724 | INFO | app.core.rag_pipeline | Configured Groq API key for current pipeline session
+2026-06-13 13:43:52,754 | INFO | app.core.rag_pipeline | Retrieving context through RAG pipeline
+2026-06-13 13:43:52,755 | INFO | app.core.retriever | Retrieving context for question with top_k=3
+2026-06-13 13:43:52,756 | INFO | app.core.embedder | Generating embeddings for 1 texts with batch size 32
+2026-06-13 13:43:52,757 | INFO | app.core.embedder | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-13 13:44:04,094 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-06-13 13:44:05,104 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-06-13 13:44:13,211 | INFO | app.core.embedder | Generated 1 embeddings
+2026-06-13 13:44:13,211 | INFO | app.core.vector_store | Querying ChromaDB collection with 1 embedding(s), n_results=3
+2026-06-13 13:44:13,211 | INFO | app.core.vector_store | Loading ChromaDB collection: document_collection
+2026-06-13 13:44:13,212 | INFO | app.core.vector_store | Initializing persistent ChromaDB client at: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\chroma_db
+2026-06-13 13:44:14,420 | INFO | app.core.retriever | Retrieved 3 chunks; 3 met similarity threshold 0.30
+2026-06-13 13:44:14,421 | INFO | app.core.rag_pipeline | Retrieved 3 context chunk(s) in 21.667s
+2026-06-13 13:44:14,421 | INFO | app.core.llm_client | Generating answer with Groq model: llama3-8b-8192
+2026-06-13 13:44:14,422 | INFO | app.core.llm_client | Initializing Groq client
+2026-06-13 13:44:14,944 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-13 13:44:14,945 | ERROR | app.core.llm_client | Groq answer generation failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 67, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\resources\chat\completions.py", line 461, in create
+    return self._post(
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-06-13 13:44:14,983 | ERROR | app.core.rag_pipeline | Failed to generate answer
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 67, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\resources\chat\completions.py", line 461, in create
+    return self._post(
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 187, in generate_answer
+    answer = self.llm_client.generate(messages)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 78, in generate
+    raise LLMClientError("Groq answer generation failed") from exc
+app.core.llm_client.LLMClientError: Groq answer generation failed
+2026-06-13 13:44:14,985 | ERROR | __main__ | Question answering failed
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 67, in generate
+    response = self.client.chat.completions.create(
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\resources\chat\completions.py", line 461, in create
+    return self._post(
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\_base_client.py", line 1284, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "C:\Users\sandh\AppData\Local\Programs\Python\Python310\lib\site-packages\groq\_base_client.py", line 1071, in request
+    raise self._make_status_error_from_response(err.response) from None
+groq.BadRequestError: Error code: 400 - {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 187, in generate_answer
+    answer = self.llm_client.generate(messages)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\llm_client.py", line 78, in generate
+    raise LLMClientError("Groq answer generation failed") from exc
+app.core.llm_client.LLMClientError: Groq answer generation failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app.py", line 187, in handle_user_question
+    answer = pipeline.generate_answer(question=question, context=sources)
+  File "C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\app\core\rag_pipeline.py", line 190, in generate_answer
+    raise RAGPipelineError(f"Failed to generate answer: {exc}") from exc
+app.core.rag_pipeline.RAGPipelineError: Failed to generate answer: Groq answer generation failed
+2026-06-13 13:46:29,615 | INFO | app.core.rag_pipeline | Configured Groq API key for current pipeline session
+2026-06-13 13:46:34,592 | INFO | app.core.rag_pipeline | Configured Groq API key for current pipeline session
+2026-06-13 13:46:49,041 | INFO | app.core.rag_pipeline | Configured Groq API key for current pipeline session
+2026-06-13 13:46:49,051 | INFO | app.core.rag_pipeline | Retrieving context through RAG pipeline
+2026-06-13 13:46:49,051 | INFO | app.core.retriever | Retrieving context for question with top_k=3
+2026-06-13 13:46:49,052 | INFO | app.core.embedder | Generating embeddings for 1 texts with batch size 32
+2026-06-13 13:46:49,053 | INFO | app.core.embedder | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2026-06-13 13:46:57,225 | INFO | sentence_transformers.base.model | No device provided, using cpu
+2026-06-13 13:46:58,261 | INFO | sentence_transformers.base.model | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-06-13 13:47:06,464 | INFO | app.core.embedder | Generated 1 embeddings
+2026-06-13 13:47:06,464 | INFO | app.core.vector_store | Querying ChromaDB collection with 1 embedding(s), n_results=3
+2026-06-13 13:47:06,464 | INFO | app.core.vector_store | Loading ChromaDB collection: document_collection
+2026-06-13 13:47:06,465 | INFO | app.core.vector_store | Initializing persistent ChromaDB client at: C:\Users\sandh\Documents\Codex\2026-06-13\create-the-initial-project-structure-for\chroma_db
+2026-06-13 13:47:07,401 | INFO | app.core.retriever | Retrieved 3 chunks; 3 met similarity threshold 0.30
+2026-06-13 13:47:07,401 | INFO | app.core.rag_pipeline | Retrieved 3 context chunk(s) in 18.350s
+2026-06-13 13:47:07,402 | INFO | app.core.llm_client | Generating answer with Groq model: llama-3.1-8b-instant
+2026-06-13 13:47:07,402 | INFO | app.core.llm_client | Initializing Groq client
+2026-06-13 13:47:08,189 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-13 13:47:08,205 | INFO | app.core.rag_pipeline | Generated answer in 0.804s
+2026-06-13 13:47:08,210 | INFO | __main__ | UI question answered in 19.161s

@@ -1,0 +1,14 @@
+{
+  "1f64ef139b5f7897ee772cbbf3c6ee363ab8930308a0378aaccd925bc609e47a": {
+    "chunk_count": 256,
+    "processed_at": "2026-06-13T07:32:58.485619+00:00",
+    "sha256": "1f64ef139b5f7897ee772cbbf3c6ee363ab8930308a0378aaccd925bc609e47a",
+    "source_file": "R20CSE2202-OPERATING-SYSTEMS.pdf"
+  },
+  "60742ac9fad77cc758b5f709537b8fda106e85b611a8e4a12f217b7c3e400355": {
+    "chunk_count": 12,
+    "processed_at": "2026-06-13T07:34:43.698542+00:00",
+    "sha256": "60742ac9fad77cc758b5f709537b8fda106e85b611a8e4a12f217b7c3e400355",
+    "source_file": "R20CSE2202-OPERATING-SYSTEMS-42-45.pdf"
+  }
+}
